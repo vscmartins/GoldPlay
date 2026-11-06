@@ -16,7 +16,7 @@
     --color-gray: #2A2A2A;
     --color-surface: #2A2A35;
 
-    --font-size-h1: 40px;    
+    --font-size-h1: 65px;    
     --font-size-h2: 35px;    
     --font-size-h3: 30px;    
     --font-size-h4: 25px;    
@@ -25,5 +25,5 @@
 
     --font-title: "Bebas Neue", sans-serif;
     --font-body: "Inter", sans-serif;
-    
+
 }
