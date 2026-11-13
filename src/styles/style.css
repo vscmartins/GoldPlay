@@ -178,3 +178,59 @@ main nav{
     grid-template-columns: repeat(4, max-content); 
     gap: 20px;
 }
+
+/* ------- MOVIES -------*/
+
+.card-movies{
+    position: relative;
+
+}
+
+.details-movies{
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    color: var(--color-foreground);
+}
+
+.details-movies h3{
+    font-family: var(--font-title);
+    font-weight: 400;
+    font-size: var(--font-size-h3);
+}
+
+.details-movies p{
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+}
+
+.section-movies{
+    display: flex;
+    justify-content: center;
+    padding: 60px 0; 
+    background-color: var(--color-gray);
+}
+
+.section-movies > div {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.section-movies h2{
+    color: var(--color-foreground);
+    font-size: var(--font-size-h2);
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.section-movies h2 span{
+    color: var(--color-brand);
+}
+
+.container-movies{
+    display: grid;
+    grid-template-columns: repeat(6, max-content);
+    gap: 20px;
+    
+}
