@@ -306,3 +306,110 @@ main nav{
     grid-template-columns: repeat(4, max-content);
     gap: 20px;
 }
+
+/* ------- Plans -------*/
+
+.section-plans{
+    display: flex;
+    justify-content: center;
+    padding: 60px 0;
+    background-color: var(--color-gray);
+}  
+
+.section-plans > div{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.plans-content h2 {
+    color: var(--color-foreground);
+    font-size: var(--font-size-h2);
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.plans-content h2 span{
+    color: var(--color-brand);
+}
+
+.plans-content p {
+    color: var(--color-foreground);
+    font-family: var(--font-body);
+    width: 230px;
+}
+.plans-container{
+    display: flex;
+    justify-content: center;
+    font-family: var(--font-body);
+    font-weight: 700;
+
+}
+.plans-container{
+    display: grid;
+    grid-template-columns: repeat(4, max-content);
+    gap: 20px;
+}
+
+
+.plans-cart {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;    
+    background-color: var(--color-black);
+    border-radius: 5px;
+    padding: 30px;
+}
+.title-cart{
+    color: var(--color-foreground);
+    font-size: var(--font-size-h4);
+    font-family: var(--font-title);
+    font-weight: 400;
+    border-bottom: 1px solid var(--color-foreground);
+
+}
+.title-cart span{
+    color: var(--color-brand);
+}
+.title-preco{
+    display: flex;
+    font-size: 22px;
+    font-weight: 400;
+    color: var(--color-foreground);
+    align-items: baseline;
+}
+.title-preco p{
+     font-family: var(--font-body);
+    font-size: 14px;
+    color: var(--color-foreground);
+}
+.title-preco p span{
+    font-size: 14px;
+    color: var(--color-brand);
+}
+.plans-cart h4 span{
+ color: var(--color-brand);
+}
+.Benefits{
+    display: flex;
+    gap: 5px ;
+}
+
+.Benefits p{
+    color: var(--color-foreground);
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.btnPlans button{
+    display: flex;
+    
+}
+.btnPlans button{
+    padding: 10px 70px;
+    border-radius: 5px;
+    font-family: var(--font-body);
+    font-weight: 700;
+    background-color: var(--color-brand);
+}
